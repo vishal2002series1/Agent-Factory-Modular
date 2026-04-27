@@ -1,0 +1,9 @@
+fastapi 
+uvicorn 
+sqlalchemy 
+langgraph 
+langchain-openai 
+langchain-aws 
+pydantic 
+mcp 
+anyio
